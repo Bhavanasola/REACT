@@ -1,38 +1,156 @@
-.App {
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #bdca89;
+}
+
+.form-container {
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: rgb(142, 243, 165);
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(172, 163, 39, 0.1);
+}
+
+h2 {
   text-align: center;
+  color: #202124;
+  margin-bottom: 30px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.users-table {
+  margin-top: 30px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.users-table table {
+  width: 100%;
+  border-collapse: collapse;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.users-table th, .users-table td {
+  border: 1px solid #c04d8c;
+  padding: 10px;
+  text-align: left;
+}
+
+.users-table th {
+  background-color: #2b8bbc;
+}
+
+.users-table tr:hover {
+  background-color: #446398;
+}
+
+.users-table button {
+  padding: 5px 10px;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.users-table button:hover {
+  background-color: #bdc3ca;
+}
+.edit-container {
+  width: 50%;
+  margin: 30px auto;
+  padding: 20px;
+  border: 2px solid #007BFF;
+  border-radius: 10px;
+  background-color: #f7f9fc;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.edit-container h2 {
+  text-align: center;
+  color: #007BFF;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 10px;
+  vertical-align: middle;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #007BFF;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+.form-container, .edit-container, .table-container {
+  width: 60%;
+  margin: 30px auto;
+  padding: 20px;
+  border: 2px solid #007BFF;
+  border-radius: 10px;
+  background-color: #f7f9fc;
+}
+
+h2 {
+  text-align: center;
+  color: #007BFF;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #007BFF;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+input {
+  width: 100%;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button {
+  background-color: #007BFF;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
 }
